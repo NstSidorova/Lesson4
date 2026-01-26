@@ -9,6 +9,7 @@ const yourName: string = "Настя";
 if (text.includes(yourName)) {
   console.log(text.toLowerCase());
 } else {
-  const a = text.slice(0, text.indexOf(name)) + yourName + text.slice(text.indexOf(name) + name.length);
+  const indexName = text.indexOf(name);
+  const a = text.slice(0, indexName) + yourName + text.slice(indexName + name.length);
   console.log(a.toLowerCase());
 }
