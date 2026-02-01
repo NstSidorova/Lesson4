@@ -19,9 +19,5 @@ const amount = order.slice(order.indexOf(part3) + part3.length);
 const amountInt = Number.parseFloat(amount);
 const sum = Math.ceil(amountInt);
 
-// преобразовать строку в формат:
-// Заказ № 1456 от 26/01/2026 09:07 на сумму 16 рублей
-
-
 const result = `Заказ № ${orderNumber} от ${day}/${month}/${year} ${hours}:${minutes} на сумму ${sum} рублей`;
 console.log(result);
